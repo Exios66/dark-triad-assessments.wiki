@@ -1,6 +1,6 @@
 SDT3
 [[Test Taker Prompt <v1>]]
-[[Short Dark Tetrad SDT4\]]
+[Short Dark Tetrad - SDT4](https://github.com/Exios66/dark-triad-assessments/wiki/Short-Dark-Tetrad----SDT4)
 [[Dirty Dozen DD-12-Item\]]
 - - -
 1. “It's not wise to tell your secrets.”
