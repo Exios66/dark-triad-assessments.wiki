@@ -43,4 +43,46 @@ The application is primarily contained within a single `index.html` file, which 
 - Calculates scores based on user responses, accounting for reversed items
 
 ### Data Export/Import
-- Utilizes the `Blob` API an
+- Utilizes the `Blob` API and `URL.createObjectURL` for file downloads
+- FileReader API for importing and parsing uploaded files
+
+### Statistical Analyses
+- Leverages the Math.js library for complex mathematical operations
+- Implements various statistical formulas directly in JavaScript
+
+### Data Visualization
+- Utilizes Chart.js for creating interactive and responsive charts
+- Custom configuration for each chart type to match the application's design
+
+## Performance Considerations
+
+- Lazy loading of certain scripts and resources
+- Use of `requestAnimationFrame` for smooth animations
+- Efficient DOM manipulation to minimize repaints and reflows
+
+## Security Considerations
+
+- All data processing is done client-side, ensuring user data privacy
+- No external API calls or data storage, minimizing potential security risks
+
+## Browser Compatibility
+
+- Designed to work on modern browsers (Chrome, Firefox, Safari, Edge)
+- Uses ES6+ features, so older browsers may not be fully supported
+
+## Future Development Considerations
+
+- Potential migration to a framework like React or Vue.js for improved state management and component-based architecture
+- Implementation of a backend for data persistence and more complex analyses
+- Addition of user authentication for personalized experiences and data saving
+
+## Contributing
+
+Developers interested in contributing to the project should:
+
+1. Fork the repository
+2. Create a feature branch
+3. Make changes and test thoroughly
+4. Submit a pull request with a clear description of the changes and their purpose
+
+For more detailed contribution guidelines, please refer to the CONTRIBUTING.md file in the repository.
