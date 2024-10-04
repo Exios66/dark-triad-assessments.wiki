@@ -1,26 +1,65 @@
-The Dirty Dozen Dark Triad Assessment Questionnaire consists of 12 items that measure narcissism, psychopathy, and Machiavellianism. Here are the 12 items from the scale[1]:
+# The Dirty Dozen Assessment
 
-1. I tend to manipulate others to get my way.
-2. I tend to lack remorse.
-3. I tend to want others to admire me.
-4. I tend to be unconcerned with the morality of my actions.
-5. I have used deceit or lied to get my way.
-6. I tend to be callous or insensitive.
-7. I have used flattery to get my way.
-8. I tend to seek prestige or status.
-9. I tend to be cynical.
-10. I tend to exploit others toward my own end.
-11. I tend to expect special favors from others.
-12. I want others to pay attention to me.
+The Dirty Dozen is a concise 12-item measure designed to assess the Dark Triad personality traits: Machiavellianism, Narcissism, and Psychopathy.
 
-These items are rated on a 7-point Likert scale, where 1 indicates strong disagreement and 7 indicates strong agreement[2]. The questionnaire is designed to assess the three subclinical dark triad traits:
+## Overview
 
-- Machiavellianism (items 1, 5, 7, 10)
-- Psychopathy (items 2, 4, 6, 9)
-- Narcissism (items 3, 8, 11, 12)
+- **Items**: 12
+- **Scoring**: 5-point Likert scale (1 = Strongly Disagree, 5 = Strongly Agree)
+- **Subscales**: Machiavellianism, Narcissism, Psychopathy
 
-The Dirty Dozen scale was developed as a brief measure to identify key features of the "Dark" or Toxic Triad, providing researchers and clinicians with a quick and efficient tool for assessing these personality traits[1][2].
+## Questionnaire Items
 
-Sources
-[1] Dark Triad Scale (Dirty Dozen) - Assessment, Statistics, and Research https://statistics.suttong.com/2018/10/dark-triad-scale-dirty-dozen.html
-[2] Dark Triad Dirty Dozen - Wikipedia https://en.wikipedia.org/wiki/Dark_Triad_Dirty_Dozen
+### Machiavellianism
+1. "I tend to manipulate others to get my way."
+2. "I have used deceit or lied to get my way."
+3. "I have used flattery to get my way."
+4. "I tend to exploit others towards my own end."
+
+### Narcissism
+5. "I tend to want others to admire me."
+6. "I tend to want others to pay attention to me."
+7. "I tend to seek prestige or status."
+8. "I tend to expect special favors from others."
+
+### Psychopathy
+9. "I tend to lack remorse."
+10. "I tend to be unconcerned with the morality of my actions."
+11. "I tend to be callous or insensitive."
+12. "I tend to be cynical."
+
+## Scoring
+
+1. Calculate the mean score for each subscale (Machiavellianism, Narcissism, Psychopathy).
+2. The overall Dark Triad score can be calculated by averaging all 12 items.
+
+## Interpretation
+
+Higher scores on each subscale indicate a stronger presence of that particular Dark Triad trait:
+
+- **Machiavellianism**: Strategic manipulation and exploitation of others
+- **Narcissism**: Grandiosity, egotism, and need for admiration
+- **Psychopathy**: Lack of empathy, callousness, and cynicism
+
+Scores can range from 1 to 5 for each subscale and the overall Dark Triad measure.
+
+## Psychometric Properties
+
+- **Reliability**: The Dirty Dozen has demonstrated good internal consistency across various studies.
+- **Validity**: It shows strong correlations with longer Dark Triad measures and relevant behavioral outcomes.
+- **Efficiency**: Its brevity makes it ideal for research settings where time or questionnaire space is limited.
+
+## Advantages and Limitations
+
+### Advantages
+- Quick and easy to administer
+- Useful for large-scale surveys or when assessment time is limited
+- Demonstrates good psychometric properties despite its brevity
+
+### Limitations
+- May not capture the full complexity of the Dark Triad traits
+- Some researchers argue it may oversimplify the constructs
+
+## References
+
+1. Jonason, P. K., & Webster, G. D. (2010). The Dirty Dozen: A concise measure of the Dark Triad. Psychological Assessment, 22(2), 420-432.
