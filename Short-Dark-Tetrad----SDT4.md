@@ -1,4 +1,5 @@
-[[https://github.com/Exios66/dark-triad-assessments/wiki/SDT3----Short-Dark-Triad-Assessment-3]]
+[SDT3 - Short Dark Triad Assessment 3](https://github.com/Exios66/dark-triad-assessments/wiki/SDT3----Short-Dark-Triad-Assessment-3)
+
 - - -
 ## Short Dark Tetrad (SD4) Items
 
