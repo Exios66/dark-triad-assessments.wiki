@@ -1,4 +1,4 @@
-[[Short Dark Triad 3 Assessment (SDT3)]]
+[[SDT3 Short Dark Triad Assessment 3]]
 - - -
 ## Short Dark Tetrad (SD4) Items
 
