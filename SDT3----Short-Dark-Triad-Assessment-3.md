@@ -3,9 +3,6 @@ SDT3
 [Short Dark Tetrad - SDT4](https://github.com/Exios66/dark-triad-assessments/wiki/Short-Dark-Tetrad----SDT4)
 [[Dirty Dozen DD-12-Item\]]
 
-
-Here's an improved markdown version of the SDT3 (Short Dark Triad 3) assessment wiki page:
-
 # Short Dark Triad 3 (SDT3) Assessment
 
 The Short Dark Triad 3 (SDT3) is a 27-item self-report questionnaire designed to measure the Dark Triad personality traits: Machiavellianism, Narcissism, and Psychopathy.
